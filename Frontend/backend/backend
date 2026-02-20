@@ -1,0 +1,2 @@
+
+# set SESSION_SECRET and MONGO_URI in .env
